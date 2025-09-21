@@ -1,0 +1,7 @@
+- [ ] Categorize contracts
+    - [ ] Based on if price is same as in metadata
+        - [ ] Or other data
+    - [ ] Classify with LLM
+        - [ ] Is good or not
+            - [ ] Why
+        - [ ] Potential issues
